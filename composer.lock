@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "60e4bf6fabaf31e3af822a03eac5ea2c",
+    "content-hash": "6781cc4b8a4e7197c1ed9bd11be03831",
     "packages": [
         {
             "name": "evp/money",
