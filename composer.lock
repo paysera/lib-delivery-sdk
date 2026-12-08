@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "60e4bf6fabaf31e3af822a03eac5ea2c",
+    "content-hash": "e48b7a38c18deabae8895a4d05e3ba5f",
     "packages": [
         {
             "name": "evp/money",
@@ -570,23 +570,23 @@
         },
         {
             "name": "paysera/lib-rest-client-common",
-            "version": "2.7.1",
+            "version": "2.9.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/paysera/lib-rest-client-common.git",
-                "reference": "57b581abba953ed8ac956035c1e937d0e9cef3ea"
+                "reference": "9003069e00358807519751945cb3614d75a9be26"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/paysera/lib-rest-client-common/zipball/57b581abba953ed8ac956035c1e937d0e9cef3ea",
-                "reference": "57b581abba953ed8ac956035c1e937d0e9cef3ea",
+                "url": "https://api.github.com/repos/paysera/lib-rest-client-common/zipball/9003069e00358807519751945cb3614d75a9be26",
+                "reference": "9003069e00358807519751945cb3614d75a9be26",
                 "shasum": ""
             },
             "require": {
                 "ext-json": "*",
-                "fig/http-message-util": "^1.0",
-                "guzzlehttp/guzzle": "^6.0 | ^7.0",
-                "guzzlehttp/psr7": "^1.4|^2.0",
+                "fig/http-message-util": "^1.1",
+                "guzzlehttp/guzzle": "^6.4 | ^7.0",
+                "guzzlehttp/psr7": "^1.7|^2.0",
                 "php": ">=7.4",
                 "psr/http-message": "^1.0|^2.0"
             },
@@ -603,9 +603,9 @@
             "description": "Base classes/helpers used in REST Clients",
             "support": {
                 "issues": "https://github.com/paysera/lib-rest-client-common/issues",
-                "source": "https://github.com/paysera/lib-rest-client-common/tree/2.7.1"
+                "source": "https://github.com/paysera/lib-rest-client-common/tree/2.9.1"
             },
-            "time": "2025-03-17T09:53:44+00:00"
+            "time": "2026-12-07T08:31:32+00:00"
         },
         {
             "name": "psr/container",
@@ -5204,12 +5204,12 @@
     ],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": [],
+    "stability-flags": {},
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
         "php": ">=7.4"
     },
-    "platform-dev": [],
+    "platform-dev": {},
     "plugin-api-version": "2.6.0"
 }
