@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Added PHP 8.4 and PHP 8.5 to the CI test matrix, quoted the PHP versions so the `8.0` job runs on PHP 8.0, and turned off fail-fast so one failing job does not cancel the others
 - Require `paysera/lib-rest-client-common` `^2.9.1`, the first release without the PHP 8.4/8.5 deprecation notices in `ApiClient::createRequest()`, `ApiClient::createRequestWithParameters()` and `RequestException::__construct()`
 - Raised the minimum `mockery/mockery` dev dependency to `^1.6.12`, the first release whose mocks are PHP 8.4 compatible
+- Require `guzzlehttp/guzzle` `^7.9` and `guzzlehttp/promises` `^2.0.3`, and raised the minimum `phpunit/phpunit` dev dependency to `^9.6.22`: older releases, still allowed through `paysera/lib-rest-client-common`, emit PHP 8.4/8.5 deprecation notices
+- The CI `prefer-lowest` and `prefer-stable` jobs now install the lowest and the newest allowed dependencies with `composer update` instead of all installing `composer.lock`
 - Tests run with `error_reporting=-1` (set in `phpunit.xml`), so a PHP deprecation notice fails the test suite even though the CI Docker image hides deprecations in its php.ini
 
 ## 0.5.0 - 2026-05-05

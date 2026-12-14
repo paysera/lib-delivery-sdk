@@ -31,6 +31,6 @@ jobs:
             -u root \
             -v $GITHUB_WORKSPACE:/var/www \
             lib_delivery_sdk_ci \
-            /bin/bash -c "mkdir -p /var/www/vendor && composer install --no-cache --no-interaction --no-progress --ignore-platform-reqs && composer run phpunit"
+            /bin/bash -c "mkdir -p /var/www/vendor && composer update --${{ matrix.dependency-version }} --prefer-dist --no-cache --no-interaction --no-progress && composer run phpunit"
 
 
